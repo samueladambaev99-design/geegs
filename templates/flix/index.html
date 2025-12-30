@@ -1,0 +1,26 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Flix</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+<h1>{{ settings.title }}</h1>
+<p>{{ settings.description }}</p>
+<hr>
+
+<h2>Фильмы</h2>
+
+{% for movie in movies %}
+    <div class="movie">
+        <h3>{{ movie.title }}</h3>
+        <p>{{ movie.description }}</p>
+    </div>
+{% endfor %}
+
+</body>
+</html>
